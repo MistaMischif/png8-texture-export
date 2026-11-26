@@ -7,6 +7,8 @@ for the repetitive export work that gets between an idea and a playable game.
 
 ## Download and run
 
+**[Download for Windows x64](https://github.com/MistaMischif/png8-texture-export/releases/download/v1.4.0/PNG8-Texture-Export-1.4.0-Windows-x64.zip)** · [All release files](https://github.com/MistaMischif/png8-texture-export/releases/tag/v1.4.0) · [Source](https://github.com/MistaMischif/png8-texture-export)
+
 Download the Windows x64 ZIP from this repository's Releases page, extract it,
 and double-click **PNG8-Texture-Export.exe**. Keep the accompanying `_internal`
 folder beside the executable. No Python installation, account, subscription,
