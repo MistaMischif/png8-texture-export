@@ -1,0 +1,2 @@
+ca713c95c7bb1af05c200c7b7f9314108a6dd74754c6d712504d893c84dc4a4e  PNG8-Texture-Export-1.4.0-Source.zip
+697a4da736d3f93dffe6f547e5fe5da08c81549484291fdc243297a3c21f1db5  PNG8-Texture-Export-1.4.0-Windows-x64.zip
